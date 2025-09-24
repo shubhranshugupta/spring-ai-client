@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jts-mcp": {
+      "command": "java",
+      "args": [
+        "-Dspring.ai.mcp.server.transport=STDIO",
+        "-jar",
+        "<JAR location>"
+      ]
+    }
+  }
+}
